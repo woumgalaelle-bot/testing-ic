@@ -1,3 +1,6 @@
+# .github/workflows/ci.yml
+# check each action's page for its current major version
+name: CI
 on: [push, pull_request]
 jobs:
 test:
