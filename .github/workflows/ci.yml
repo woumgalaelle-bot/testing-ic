@@ -1,14 +1,12 @@
-# .github/workflows/ci.yml
-# check each action's page for its current major version
 name: CI
 on: [push, pull_request]
 jobs:
-test:
-runs-on: ubuntu-latest
-steps:
-- uses: actions/checkout@v6
-- uses: actions/setup-python@v6
-with:
-python-version: "3.12"
-- run: pip install pytest
-- run: pytest
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: pytest
